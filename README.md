@@ -6,7 +6,7 @@
 
 ## 🔗 Live Demo
 
-Live Demo: [Open SmartSupport AI](http://127.0.0.1:5000/)
+Live Demo: [https://smartsupport-ai-gamma.vercel.app]
 
 > Try the deployed application using the link above.
 
